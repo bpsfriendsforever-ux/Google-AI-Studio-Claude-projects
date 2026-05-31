@@ -1,0 +1,6 @@
+{
+  "name": "Wheelie",
+  "description": "A webapp for booking and managing personal vehicle services with real-time status tracking, messaging, and a dedicated mechanic portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
